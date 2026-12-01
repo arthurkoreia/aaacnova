@@ -103,7 +103,7 @@ button{font:inherit;border:0;border-radius:10px;padding:11px 16px;font-weight:70
     <p id="pixMensagem" class="pix-mensagem" aria-live="polite"></p>
     <small>PIX — CNPJ</small>
   </div>
-  <p class="muted" style="text-align:center;margin-top:18px">Editor de conteúdo Arthur Lima · UNIP - Campinas.</p>
+  <p class="muted" style="text-align:center;margin-top:18px">Editor de conteúdo Arthur, Gabriel, Pedro, Laura e Wictor · UNIP - Campinas.</p>
   <p class="aviso-editor">Dica: clique duas vezes nos textos destacados para editá-los. As alterações ficam salvas neste navegador.</p>
 </main>
 <script>
